@@ -5,7 +5,15 @@
 > 🥉 **TEKNOFEST 2026 · 3rd in Türkiye** · [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html)  
 > I reported bugs, coordinated tasks and handled team communication for Anadolu Karataylıları in the Development category.
 
-## Featured projects
+## Interactive labs
+
+<table><tr>
+<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/tourbench/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/tourbench.png" alt="TourBench preview" width="100%"><br><strong>TourBench ↗</strong></a><p>Move a stop and compare a 2-opt tour with the exact shortest route.</p><a href="https://github.com/MustafaSoyy/tourbench">Code</a> · <a href="https://github.com/MustafaSoyy/tourbench/actions/workflows/test.yml">Tests</a></td>
+<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/corequeue/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/corequeue.png" alt="CoreQueue preview" width="100%"><br><strong>CoreQueue ↗</strong></a><p>Change the time slice and see which processes spend longer waiting.</p><a href="https://github.com/MustafaSoyy/corequeue">Code</a> · <a href="https://github.com/MustafaSoyy/corequeue/actions/workflows/test.yml">Tests</a></td>
+<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/pixelmill/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/pixelmill.png" alt="PixelMill preview" width="100%"><br><strong>PixelMill ↗</strong></a><p>Try a filter and inspect the RGB histogram before exporting a PNG.</p><a href="https://github.com/MustafaSoyy/pixelmill">Code</a> · <a href="https://github.com/MustafaSoyy/pixelmill/actions/workflows/test.yml">Tests</a></td>
+</tr></table>
+
+## Backend & mobile
 
 <p align="center"><a href="https://github.com/MustafaSoyy/slotledger"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/booking.png" width="64.5%" alt="SlotLedger in Chrome showing a confirmed lab reservation"></a> &nbsp; <a href="https://github.com/MustafaSoyy/vakit-rehberi"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/android.png" width="20%" alt="Vakit Rehberi home screen on Android 14"></a></p>
 
@@ -17,7 +25,7 @@ Eight clients try to book the same lab. The API uses a SQLite transaction to acc
 
 A classmate and I built a prayer schedule with reminders and Qibla direction. The [Android 14 emulator test](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) verifies startup and navigation. Compass and reminder checks on physical devices are pending.
 
-## Live demos
+## More live demos
 
 | Open an app | Try this | Code |
 | --- | --- | --- |
