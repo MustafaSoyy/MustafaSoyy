@@ -1,5 +1,6 @@
 <h1 align="center">Mustafa Soy</h1>
-<p align="center"><strong>Computer Engineering · KTO Karatay University</strong><br>Second-year student seeking a summer 2027 internship in software development or QA in Kayseri or Konya.</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,sqlite,dart,flutter,js,git&amp;perline=6" width="220" alt="Python, SQLite, Dart, Flutter, JavaScript and Git"></p>
+<p align="center"><strong>Computer Engineering · KTO Karatay University</strong><br>I build mobile apps and test software, from bug reports to concurrent booking requests.<br><strong>Summer 2027</strong> · Seeking a software development or QA internship in Kayseri or Konya.</p>
 <p align="center"><a href="https://mustafasoyy.github.io/Mustafa_Soy_CV.pdf"><strong>View CV</strong></a> &nbsp; · &nbsp; <a href="https://mustafasoyy.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mustafasoy/">LinkedIn</a></p>
 
 > 🥉 **TEKNOFEST 2026 · 3rd in Türkiye** · [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html)  
@@ -7,10 +8,12 @@
 
 ## Interactive labs
 
+Open a preview to run the demo in your browser.
+
 <table><tr>
-<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/tourbench/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/tourbench.png" alt="TourBench preview" width="100%"><br><strong>TourBench ↗</strong></a><p>Move a stop and compare a 2-opt tour with the exact shortest route.</p><a href="https://github.com/MustafaSoyy/tourbench">Code</a> · <a href="https://github.com/MustafaSoyy/tourbench/actions/workflows/test.yml">Tests</a></td>
-<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/corequeue/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/corequeue.png" alt="CoreQueue preview" width="100%"><br><strong>CoreQueue ↗</strong></a><p>Change the time slice and see which processes spend longer waiting.</p><a href="https://github.com/MustafaSoyy/corequeue">Code</a> · <a href="https://github.com/MustafaSoyy/corequeue/actions/workflows/test.yml">Tests</a></td>
-<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/pixelmill/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/pixelmill.png" alt="PixelMill preview" width="100%"><br><strong>PixelMill ↗</strong></a><p>Try a filter and inspect the RGB histogram before exporting a PNG.</p><a href="https://github.com/MustafaSoyy/pixelmill">Code</a> · <a href="https://github.com/MustafaSoyy/pixelmill/actions/workflows/test.yml">Tests</a></td>
+<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/tourbench/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/tourbench.png" alt="TourBench preview" width="100%"><br><strong>TourBench ↗</strong></a><p>Compare 2-opt with the exact shortest tour for up to 14 stops.</p><a href="https://github.com/MustafaSoyy/tourbench">Code</a> · <a href="https://github.com/MustafaSoyy/tourbench/actions/workflows/test.yml">Tests</a></td>
+<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/corequeue/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/corequeue.png" alt="CoreQueue preview" width="100%"><br><strong>CoreQueue ↗</strong></a><p>Replay four CPU scheduling policies on the same workload.</p><a href="https://github.com/MustafaSoyy/corequeue">Code</a> · <a href="https://github.com/MustafaSoyy/corequeue/actions/workflows/test.yml">Tests</a></td>
+<td width="33%" valign="top"><a href="https://mustafasoyy.github.io/pixelmill/"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/pixelmill.png" alt="PixelMill preview" width="100%"><br><strong>PixelMill ↗</strong></a><p>Edit a photo locally and inspect its RGB histogram.</p><a href="https://github.com/MustafaSoyy/pixelmill">Code</a> · <a href="https://github.com/MustafaSoyy/pixelmill/actions/workflows/test.yml">Tests</a></td>
 </tr></table>
 
 ## Backend & mobile
@@ -25,15 +28,15 @@ Eight clients try to book the same lab. The API uses a SQLite transaction to acc
 
 A classmate and I built a prayer schedule with reminders and Qibla direction. The [Android 14 emulator test](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) verifies startup and navigation. Compass and reminder checks on physical devices are pending.
 
-## More live demos
+## Planning & QA tools
 
 | Open an app | Try this | Code |
 | --- | --- | --- |
-| **[Pathloom ↗](https://mustafasoyy.github.io/pathloom/)** | Change Interface from 4 to 7 days. One day of slack keeps the delay to two days. | [Algorithm](https://github.com/MustafaSoyy/pathloom/blob/main/schedule.mjs) |
-| **[Repro Note ↗](https://mustafasoyy.github.io/repro-note/)** | Select **Load example** to turn a filter reset into a GitHub issue. | [Source](https://github.com/MustafaSoyy/repro-note) |
+| **[Pathloom ↗](https://mustafasoyy.github.io/pathloom/)** | Extend a task and see when the project deadline shifts. | [Algorithm](https://github.com/MustafaSoyy/pathloom/blob/main/schedule.mjs) |
+| **[Repro Note ↗](https://mustafasoyy.github.io/repro-note/)** | Load a sample bug and export a Markdown issue report. | [Source](https://github.com/MustafaSoyy/repro-note) |
 
 <details>
-<summary><strong>More projects · testing, data quality and web apps</strong></summary>
+<summary><strong>Project archive · CLI tools, data validation and web apps</strong></summary>
 
 - [Log Report](https://github.com/MustafaSoyy/log-report) streams JSON and text logs, calculates error rates and sets CI exit codes. [Test runs](https://github.com/MustafaSoyy/log-report/actions)
 - [Response Diff](https://github.com/MustafaSoyy/response-diff) detects missing fields and type changes in JSON samples.
@@ -41,9 +44,6 @@ A classmate and I built a prayer schedule with reminders and Qibla direction. Th
 - [Task Desk](https://mustafasoyy.github.io/tasks.html) saves tasks locally with IndexedDB.
 - [City Forecast](https://mustafasoyy.github.io/weather.html) displays five-day forecasts from Open-Meteo.
 
-[![Pathloom tests](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml)
-
-[Pathloom feedback](https://github.com/MustafaSoyy/pathloom/issues/new?template=feedback.yml) · [Repro Note feedback](https://github.com/MustafaSoyy/repro-note/issues/new?template=feedback.yml) · Please use sample data in public reports.
 
 </details>
 
@@ -55,5 +55,3 @@ A classmate and I built a prayer schedule with reminders and Qibla direction. Th
 - [Introduction to Web Development with HTML, CSS, JavaScript](https://www.coursera.org/account/accomplishments/records/TUQBOP5AIQ6I)
 
 </details>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=python,sqlite,c,dart,flutter,git,bash,html,css,js&amp;perline=10" width="380" alt="Python, SQLite, C, Dart, Flutter, Git, Bash, HTML, CSS and JavaScript"></p>
