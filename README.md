@@ -20,7 +20,7 @@ My team, **Anadolu Karataylıları**, placed third in the Development category o
 | **Pathloom** · JavaScript | Calculates the critical path of a release plan. In the sample, adding three days to a task delays delivery by only two because it has one day of slack. | [Live demo](https://mustafasoyy.github.io/pathloom/) · [Algorithm](https://github.com/MustafaSoyy/pathloom/blob/main/schedule.mjs) · [![Pathloom tests](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml) |
 | **Repro Note** · JavaScript | Checks for missing details and identical outcomes. Exports Markdown with severity counts while keeping raw logs out of the report. | [Live demo](https://mustafasoyy.github.io/repro-note/) · [Source](https://github.com/MustafaSoyy/repro-note) |
 | **Log Report** · Python | Streams text and JSON logs, calculates error rates and returns exit codes for CI. Nine automated tests cover parsing and CLI behavior. | [Source](https://github.com/MustafaSoyy/log-report) · [Test runs](https://github.com/MustafaSoyy/log-report/actions) |
-| **Vakit Rehberi** · Flutter, Dart | A two-person Flutter project for prayer times, reminders and Qibla direction. CI checks time parsing and bearings and produces a debug APK in a separate Android job. | [Source](https://github.com/MustafaSoyy/vakit-rehberi) · [![Android build and Dart checks](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml) |
+| **Vakit Rehberi** · Flutter, Dart | A two-person Flutter project for prayer times, reminders and Qibla direction. An [Android 14 emulator test](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) installs a passing APK and checks that the Flutter navigation appears. | [Source](https://github.com/MustafaSoyy/vakit-rehberi) · [![Android build and Dart checks](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml) |
 
 ### Data quality tools
 
@@ -29,6 +29,8 @@ My team, **Anadolu Karataylıları**, placed third in the Development category o
 ### More browser projects
 
 [Task Desk](https://mustafasoyy.github.io/tasks.html) saves tasks locally with IndexedDB. [City Forecast](https://mustafasoyy.github.io/weather.html) displays five-day forecasts from Open-Meteo.
+
+Tried a demo? Share what worked or where you got stuck in [Pathloom](https://github.com/MustafaSoyy/pathloom/issues/new?template=feedback.yml) or [Repro Note](https://github.com/MustafaSoyy/repro-note/issues/new?template=feedback.yml). Feedback is public, so please use sample data.
 
 ## Languages and tools
 
