@@ -9,18 +9,35 @@ I’m a second-year student looking for a **summer 2027 software development or 
 
 My team, **Anadolu Karataylıları**, placed third in the Development category of the [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html). I identified bugs in Pardus, coordinated tasks and handled team communication.
 
-## Explore my work
+## Selected work
 
-- **[Run Repro Note in your browser](https://mustafasoyy.github.io/repro-note/)** · Select **Load example** to see how a filter reset becomes a reproducible GitHub issue.
-- **[Inspect the SlotLedger race test](https://github.com/MustafaSoyy/slotledger/blob/main/test_ledger.py)** · Eight clients try to book the same lab. The test checks for one successful booking, seven HTTP 409 responses and one stored record.
+**[Try Repro Note](https://mustafasoyy.github.io/repro-note/)** · Choose **Load example** to turn a filter reset into a reproducible bug report.  
+**[Try Pathloom](https://mustafasoyy.github.io/pathloom/)** · Change Interface from 4 to 7 days. One day of slack absorbs part of the change, so delivery moves from day 13 to day 15.
 
-| Project | Engineering focus | Explore |
+<table>
+<tr><th width="74%">SlotLedger · Python &amp; SQLite</th><th>Vakit Rehberi · Flutter</th></tr>
+<tr><td align="center"><a href="https://github.com/MustafaSoyy/slotledger"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/booking.png" width="490" alt="SlotLedger in Chrome showing a confirmed one-hour lab reservation"></a></td><td align="center"><a href="https://github.com/MustafaSoyy/vakit-rehberi"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/android.png" width="152" alt="Vakit Rehberi home screen with six daily times in Istanbul on Android 14"></a></td></tr>
+</table>
+
+### [SlotLedger](https://github.com/MustafaSoyy/slotledger) · Preventing double bookings
+
+What happens when eight clients reserve the same room at once? The API takes a SQLite write lock before checking availability. The [concurrency test](https://github.com/MustafaSoyy/slotledger/blob/main/test_ledger.py) checks for one successful booking, seven conflicts and one stored record. The [Chrome test](https://github.com/MustafaSoyy/slotledger/blob/main/check_ui.py) covers the booking and cancellation flow.
+
+[![SlotLedger tests](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml)
+
+### [Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi) · Android app for prayer times
+
+A classmate and I are building this app with Flutter. The [Android 14 emulator test](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) installs the debug APK and checks the navigation tabs. Physical-device testing for the compass and reminder delivery is still pending.
+
+[![Android build and Dart checks](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml)
+
+### Developer tools
+
+| Project | What to inspect | Links |
 | --- | --- | --- |
-| **SlotLedger** · Python, SQLite | A local booking dashboard with user accounts, owner-only cancellation and atomic conflict checks. | [Dashboard & API](https://github.com/MustafaSoyy/slotledger) · [![SlotLedger tests](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml) |
-| **Pathloom** · JavaScript | Calculates the critical path of a release plan. In the sample, adding three days to a task delays delivery by only two because it has one day of slack. | [Live demo](https://mustafasoyy.github.io/pathloom/) · [Algorithm](https://github.com/MustafaSoyy/pathloom/blob/main/schedule.mjs) · [![Pathloom tests](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml) |
+| **Pathloom** | A forward and reverse pass calculates which tasks affect the deadline. | [Algorithm](https://github.com/MustafaSoyy/pathloom/blob/main/schedule.mjs) · [![Pathloom tests](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml) |
 | **Repro Note** · JavaScript | Checks for missing details and identical outcomes. Exports Markdown with severity counts while keeping raw logs out of the report. | [Live demo](https://mustafasoyy.github.io/repro-note/) · [Source](https://github.com/MustafaSoyy/repro-note) |
 | **Log Report** · Python | Streams text and JSON logs, calculates error rates and returns exit codes for CI. Nine automated tests cover parsing and CLI behavior. | [Source](https://github.com/MustafaSoyy/log-report) · [Test runs](https://github.com/MustafaSoyy/log-report/actions) |
-| **Vakit Rehberi** · Flutter, Dart | A two-person Flutter project for prayer times, reminders and Qibla direction. An [Android 14 emulator test](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) installs a passing APK and checks that the Flutter navigation appears. | [Source](https://github.com/MustafaSoyy/vakit-rehberi) · [![Android build and Dart checks](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml) |
 
 ### Data quality tools
 
