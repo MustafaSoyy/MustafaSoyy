@@ -2,7 +2,9 @@
 
 **Computer Engineering at KTO Karatay University** · [LinkedIn](https://www.linkedin.com/in/mustafasoy/) · [Portfolio & CV](https://mustafasoyy.github.io/) · [Repositories](https://github.com/MustafaSoyy?tab=repositories)
 
-I’m a second-year student interested in mobile development and software testing. I’m looking for a **software development internship in Konya or Kayseri, Türkiye**.
+I’m a second-year Computer Engineering student looking for a **summer 2027 software development or QA internship in Kayseri or Konya, Türkiye**. I work on Flutter apps and tools that help developers reproduce bugs and check failures.
+
+**[Try Repro Note](https://mustafasoyy.github.io/repro-note/)** · Choose **Load example** to turn a filter regression into a GitHub issue with numbered steps and a log summary.
 
 ## 🥉 TEKNOFEST 2026 · 3rd place in Türkiye
 
@@ -10,15 +12,17 @@ My team, **Anadolu Karataylıları**, placed third in the Development category o
 
 [Read the university announcement](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html)
 
-## Projects
+## Selected projects
 
-| Project | What it does | Tools |
+| Project | Engineering focus | Explore |
 | --- | --- | --- |
-| [**Vakit Rehberi**](https://github.com/MustafaSoyy/vakit-rehberi) · In development | An Android app for checking local prayer times. A classmate and I are working on location-based schedules and notifications. | Flutter, Dart |
-| [**Log Report**](https://github.com/MustafaSoyy/log-report) | Streams text and JSON logs into severity counts. Includes five automated tests. | Python, GitHub Actions |
-| [**Task Desk**](https://mustafasoyy.github.io/tasks.html) | Saves and filters tasks in the browser. | JavaScript, IndexedDB |
-| [**City Forecast**](https://mustafasoyy.github.io/weather.html) | Displays five days of weather data for five cities. | JavaScript, Open-Meteo |
-| [**Simple Interest Calculator**](https://github.com/MustafaSoyy/simple-interest-calculator) | Calculates simple interest from three inputs in the terminal. | Bash |
+| **Repro Note** · JavaScript | Checks for missing details and identical outcomes. Exports Markdown with severity counts while keeping raw logs out of the report. | [Live demo](https://mustafasoyy.github.io/repro-note/) · [Source](https://github.com/MustafaSoyy/repro-note) |
+| **Log Report** · Python | Streams text and JSON logs, calculates error rates and returns exit codes for CI. Nine automated tests cover parsing and CLI behavior. | [Source](https://github.com/MustafaSoyy/log-report) · [Test runs](https://github.com/MustafaSoyy/log-report/actions) |
+| **Vakit Rehberi** · Flutter, Dart | A classmate and I are developing an Android app for location-based prayer times, reminders and Qibla direction. | [Source](https://github.com/MustafaSoyy/vakit-rehberi) |
+
+### More browser projects
+
+[Task Desk](https://mustafasoyy.github.io/tasks.html) saves tasks locally with IndexedDB. [City Forecast](https://mustafasoyy.github.io/weather.html) displays five-day forecasts from Open-Meteo.
 
 ## Languages and tools
 
