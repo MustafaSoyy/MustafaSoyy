@@ -1,60 +1,51 @@
-# Mustafa Soy
+<h1 align="center">Mustafa Soy</h1>
+<p align="center"><strong>Computer Engineering · KTO Karatay University</strong><br>Second-year student seeking a summer 2027 internship in software development or QA in Kayseri or Konya.</p>
+<p align="center"><a href="https://mustafasoyy.github.io/Mustafa_Soy_CV.pdf"><strong>View CV</strong></a> &nbsp; · &nbsp; <a href="https://mustafasoyy.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mustafasoy/">LinkedIn</a></p>
 
-**Computer Engineering · KTO Karatay University**  
-[Portfolio](https://mustafasoyy.github.io/) · [CV (PDF)](https://mustafasoyy.github.io/Mustafa_Soy_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mustafasoy/)
+> 🥉 **TEKNOFEST 2026 · 3rd in Türkiye** · [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html)  
+> I reported bugs, coordinated tasks and handled team communication for Anadolu Karataylıları in the Development category.
 
-I’m a second-year student looking for a **summer 2027 software development or QA internship in Kayseri or Konya, Türkiye**. I build Python services and test how software handles retries, unexpected data and concurrent requests.
+## Featured projects
 
-### 🥉 TEKNOFEST 2026 · 3rd place in Türkiye
+<p align="center"><a href="https://github.com/MustafaSoyy/slotledger"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/booking.png" width="64.5%" alt="SlotLedger in Chrome showing a confirmed lab reservation"></a> &nbsp; <a href="https://github.com/MustafaSoyy/vakit-rehberi"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/android.png" width="20%" alt="Vakit Rehberi home screen on Android 14"></a></p>
 
-My team, **Anadolu Karataylıları**, placed third in the Development category of the [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html). I identified bugs in Pardus, coordinated tasks and handled team communication.
+**[SlotLedger](https://github.com/MustafaSoyy/slotledger)** · Python / SQLite &nbsp; [![SlotLedger tests](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml)
 
-## Selected work
+Eight clients try to book the same lab. The API uses a SQLite transaction to accept one booking and reject seven conflicts. [Concurrency test](https://github.com/MustafaSoyy/slotledger/blob/main/test_ledger.py) · [Chrome test](https://github.com/MustafaSoyy/slotledger/blob/main/check_ui.py)
 
-**[Try Repro Note](https://mustafasoyy.github.io/repro-note/)** · Choose **Load example** to turn a filter reset into a reproducible bug report.  
-**[Try Pathloom](https://mustafasoyy.github.io/pathloom/)** · Change Interface from 4 to 7 days. One day of slack absorbs part of the change, so delivery moves from day 13 to day 15.
+**[Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi)** · Flutter / Dart &nbsp; [![Android build and Dart checks](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml)
 
-<table>
-<tr><th width="74%">SlotLedger · Python &amp; SQLite</th><th>Vakit Rehberi · Flutter</th></tr>
-<tr><td align="center"><a href="https://github.com/MustafaSoyy/slotledger"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/booking.png" width="490" alt="SlotLedger in Chrome showing a confirmed one-hour lab reservation"></a></td><td align="center"><a href="https://github.com/MustafaSoyy/vakit-rehberi"><img src="https://github.com/MustafaSoyy/MustafaSoyy/raw/refs/heads/main/android.png" width="152" alt="Vakit Rehberi home screen with six daily times in Istanbul on Android 14"></a></td></tr>
-</table>
+A classmate and I built a prayer schedule with reminders and Qibla direction. The [Android 14 emulator test](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) verifies startup and navigation. Compass and reminder checks on physical devices are pending.
 
-### [SlotLedger](https://github.com/MustafaSoyy/slotledger) · Preventing double bookings
+## Live demos
 
-What happens when eight clients reserve the same room at once? The API takes a SQLite write lock before checking availability. The [concurrency test](https://github.com/MustafaSoyy/slotledger/blob/main/test_ledger.py) checks for one successful booking, seven conflicts and one stored record. The [Chrome test](https://github.com/MustafaSoyy/slotledger/blob/main/check_ui.py) covers the booking and cancellation flow.
-
-[![SlotLedger tests](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml)
-
-### [Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi) · Android app for prayer times
-
-A classmate and I are building this app with Flutter. The [Android 14 emulator test](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) installs the debug APK and checks the navigation tabs. Physical-device testing for the compass and reminder delivery is still pending.
-
-[![Android build and Dart checks](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml)
-
-### Developer tools
-
-| Project | What to inspect | Links |
+| Open an app | Try this | Code |
 | --- | --- | --- |
-| **Pathloom** | A forward and reverse pass calculates which tasks affect the deadline. | [Algorithm](https://github.com/MustafaSoyy/pathloom/blob/main/schedule.mjs) · [![Pathloom tests](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml) |
-| **Repro Note** · JavaScript | Checks for missing details and identical outcomes. Exports Markdown with severity counts while keeping raw logs out of the report. | [Live demo](https://mustafasoyy.github.io/repro-note/) · [Source](https://github.com/MustafaSoyy/repro-note) |
-| **Log Report** · Python | Streams text and JSON logs, calculates error rates and returns exit codes for CI. Nine automated tests cover parsing and CLI behavior. | [Source](https://github.com/MustafaSoyy/log-report) · [Test runs](https://github.com/MustafaSoyy/log-report/actions) |
+| **[Pathloom ↗](https://mustafasoyy.github.io/pathloom/)** | Change Interface from 4 to 7 days. One day of slack keeps the delay to two days. | [Algorithm](https://github.com/MustafaSoyy/pathloom/blob/main/schedule.mjs) |
+| **[Repro Note ↗](https://mustafasoyy.github.io/repro-note/)** | Select **Load example** to turn a filter reset into a GitHub issue. | [Source](https://github.com/MustafaSoyy/repro-note) |
 
-### Data quality tools
+<details>
+<summary><strong>More projects · testing, data quality and web apps</strong></summary>
 
-[Response Diff](https://github.com/MustafaSoyy/response-diff) compares JSON samples for missing fields and type changes. [Table Check](https://github.com/MustafaSoyy/table-check) flags duplicate keys, invalid dates and malformed rows before CSV import. Both include runnable examples and regression tests.
+- [Log Report](https://github.com/MustafaSoyy/log-report) streams JSON and text logs, calculates error rates and sets CI exit codes. [Test runs](https://github.com/MustafaSoyy/log-report/actions)
+- [Response Diff](https://github.com/MustafaSoyy/response-diff) detects missing fields and type changes in JSON samples.
+- [Table Check](https://github.com/MustafaSoyy/table-check) flags duplicate keys, malformed rows and invalid dates before CSV import.
+- [Task Desk](https://mustafasoyy.github.io/tasks.html) saves tasks locally with IndexedDB.
+- [City Forecast](https://mustafasoyy.github.io/weather.html) displays five-day forecasts from Open-Meteo.
 
-### More browser projects
+[![Pathloom tests](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pathloom/actions/workflows/test.yml)
 
-[Task Desk](https://mustafasoyy.github.io/tasks.html) saves tasks locally with IndexedDB. [City Forecast](https://mustafasoyy.github.io/weather.html) displays five-day forecasts from Open-Meteo.
+[Pathloom feedback](https://github.com/MustafaSoyy/pathloom/issues/new?template=feedback.yml) · [Repro Note feedback](https://github.com/MustafaSoyy/repro-note/issues/new?template=feedback.yml) · Please use sample data in public reports.
 
-Tried a demo? Share what worked or where you got stuck in [Pathloom](https://github.com/MustafaSoyy/pathloom/issues/new?template=feedback.yml) or [Repro Note](https://github.com/MustafaSoyy/repro-note/issues/new?template=feedback.yml). Feedback is public, so please use sample data.
+</details>
 
-## Languages and tools
-
-![Python, SQLite, C, Dart, Flutter, Git, Bash, HTML, CSS and JavaScript](https://skillicons.dev/icons?i=python,sqlite,c,dart,flutter,git,bash,html,css,js&perline=10)
-
-## IBM certificates · Coursera
+<details>
+<summary><strong>IBM certificates · Coursera</strong></summary>
 
 - [Introduction to Cloud Computing](https://www.coursera.org/account/accomplishments/records/3UYB94OGTFPO)
 - [Getting Started with Git and GitHub](https://www.coursera.org/account/accomplishments/records/BU41I84TUZ58)
 - [Introduction to Web Development with HTML, CSS, JavaScript](https://www.coursera.org/account/accomplishments/records/TUQBOP5AIQ6I)
+
+</details>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,sqlite,c,dart,flutter,git,bash,html,css,js&amp;perline=10" width="380" alt="Python, SQLite, C, Dart, Flutter, Git, Bash, HTML, CSS and JavaScript"></p>
