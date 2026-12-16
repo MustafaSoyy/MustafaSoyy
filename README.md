@@ -57,7 +57,7 @@ Award-winning team work with Anadolu Karataylıları. My role focused on bug det
 | [CommunicatePars](https://github.com/MustafaSoyy/communicatepars) | Cross-device integration | [![Quality checks](https://github.com/MustafaSoyy/communicatepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/communicatepars/actions/workflows/quality.yml) |
 | [AsistanPars](https://github.com/MustafaSoyy/asistanpars) | Desktop personal assistant | [![Quality checks](https://github.com/MustafaSoyy/asistanpars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/asistanpars/actions/workflows/quality.yml) |
 
-Original repositories: [techasl7585](https://github.com/techasl7585).
+Upstream authorship and team attribution are documented in the [contribution record](CONTRIBUTIONS.md).
 
 ## Planning & QA tools
 
