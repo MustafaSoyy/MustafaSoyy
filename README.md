@@ -12,11 +12,17 @@
 
 | Focus | Project | Technical evidence |
 | --- | --- | --- |
-| Backend & concurrency | **[SlotLedger](https://github.com/MustafaSoyy/slotledger)** | [Transaction design](https://github.com/MustafaSoyy/slotledger/blob/main/docs/ARCHITECTURE.md) · [11 tests · 84% coverage](https://github.com/MustafaSoyy/slotledger/actions/runs/49835679039) |
+| Backend & concurrency | **[SlotLedger](https://github.com/MustafaSoyy/slotledger)** | [Transaction design](https://github.com/MustafaSoyy/slotledger/blob/main/docs/ARCHITECTURE.md) · [Current test runs](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml) |
 | Mobile development | **[Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi)** | [Android emulator verification](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) |
 | Algorithms | **[TourBench](https://mustafasoyy.github.io/tourbench/)** | [Source and tests](https://github.com/MustafaSoyy/tourbench) · 2-opt vs. exact Held–Karp |
 | Software quality | **[SearchPars](https://github.com/MustafaSoyy/searchpars)** · team fork | [Regression fix and passing PR](https://github.com/MustafaSoyy/searchpars/pull/1) |
 | Offline web applications | **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** | [Automated checks & deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49837036304) |
+
+### Reproduce a result
+
+- **Booking conflicts** · [Run the concurrent booking tests](https://github.com/MustafaSoyy/slotledger/blob/main/test_ledger.py) to see what happens when two requests compete for one room.
+- **Route quality** · [Inspect the exhaustive reference test](https://github.com/MustafaSoyy/tourbench/blob/main/engine.test.mjs) that checks the exact solver on small maps.
+- **Data integrity** · [Review Pocket Ledger’s restore tests](https://github.com/MustafaSoyy/pocket-ledger/blob/main/model.test.js) for invalid backups and transaction fields.
 
 ## Interactive labs
 
