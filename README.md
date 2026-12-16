@@ -6,6 +6,21 @@
 > 🥉 **TEKNOFEST 2026 · 3rd in Türkiye** · [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html)  
 > I reported bugs, coordinated tasks and handled team communication for Anadolu Karataylıları in the Development category.
 
+## TEKNOFEST · Pardus team projects
+
+Award-winning team work with Anadolu Karataylıları. My role focused on bug detection, project coordination and team communication. The repositories preserve upstream authorship and commit history; subsequent maintenance changes are tracked separately.
+
+| Project | Purpose |
+| --- | --- |
+| [PerformancePars](https://github.com/MustafaSoyy/performancepars) | Linux system performance monitoring |
+| [Pardus Cihazımı Bul](https://github.com/MustafaSoyy/parduscihazimibul) | Opt-in device location prototype |
+| [Pardus Yansıt](https://github.com/MustafaSoyy/pardusyansit) | Wireless display integration |
+| [SearchPars](https://github.com/MustafaSoyy/searchpars) | AI-assisted search |
+| [CommunicatePars](https://github.com/MustafaSoyy/communicatepars) | Cross-device integration |
+| [AsistanPars](https://github.com/MustafaSoyy/asistanpars) | Desktop personal assistant |
+
+Original repositories: [techasl7585](https://github.com/techasl7585).
+
 ## Interactive labs
 
 Open a preview to run the demo in your browser.
