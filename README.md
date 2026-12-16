@@ -12,11 +12,11 @@
 
 | Focus | Project | Technical evidence |
 | --- | --- | --- |
-| Backend & concurrency | **[SlotLedger](https://github.com/MustafaSoyy/slotledger)** | [Transaction design](https://github.com/MustafaSoyy/slotledger/blob/main/docs/ARCHITECTURE.md) · [HTTP tests](https://github.com/MustafaSoyy/slotledger/actions) |
+| Backend & concurrency | **[SlotLedger](https://github.com/MustafaSoyy/slotledger)** | [Transaction design](https://github.com/MustafaSoyy/slotledger/blob/main/docs/ARCHITECTURE.md) · [11 tests · 84% coverage](https://github.com/MustafaSoyy/slotledger/actions/runs/49835679039) |
 | Mobile development | **[Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi)** | [Android emulator verification](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) |
 | Algorithms | **[TourBench](https://mustafasoyy.github.io/tourbench/)** | [Source and tests](https://github.com/MustafaSoyy/tourbench) · 2-opt vs. exact Held–Karp |
 | Software quality | **[SearchPars](https://github.com/MustafaSoyy/searchpars)** · team fork | [Regression fix and passing PR](https://github.com/MustafaSoyy/searchpars/pull/1) |
-| Offline web applications | **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** | [Automated checks & deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49832000607) |
+| Offline web applications | **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** | [Automated checks & deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49837036304) |
 
 ## Interactive labs
 
@@ -42,7 +42,7 @@ A classmate and I built a prayer schedule with reminders and Qibla direction. Th
 
 **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** · JavaScript / offline PWA · [![Pocket Ledger checks](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml)
 
-Turkish-language personal budgeting with exact integer-kuruş arithmetic, local storage, validated backups and CSV export. [Verified CI and deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49832000607). Physical-device installation has not been verified.
+Turkish-language personal budgeting with exact integer-kuruş arithmetic, local storage, validated backups and CSV export. [Verified CI and deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49837036304). Real Chrome and offline reload checks passed. Physical-device installation has not been verified.
 
 ## TEKNOFEST · Pardus team projects
 
@@ -50,7 +50,7 @@ Award-winning team work with Anadolu Karataylıları. My role focused on bug det
 
 | Project | Purpose | Automated checks |
 | --- | --- | --- |
-| [PerformancePars](https://github.com/MustafaSoyy/performancepars) | Linux system performance monitoring | [![Quality checks](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml) |
+| [PerformancePars](https://github.com/MustafaSoyy/performancepars) | Linux system performance monitoring · [Debian package](https://github.com/MustafaSoyy/performancepars/actions/runs/49835522612) | [![Quality checks](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml) |
 | [Pardus Cihazımı Bul](https://github.com/MustafaSoyy/parduscihazimibul) | Opt-in device location prototype | [![Quality checks](https://github.com/MustafaSoyy/parduscihazimibul/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/parduscihazimibul/actions/workflows/quality.yml) |
 | [Pardus Yansıt](https://github.com/MustafaSoyy/pardusyansit) | Wireless display integration | [![Quality checks](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml) |
 | [SearchPars](https://github.com/MustafaSoyy/searchpars) | AI-assisted search | [![Quality checks](https://github.com/MustafaSoyy/searchpars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/searchpars/actions/workflows/quality.yml) |
