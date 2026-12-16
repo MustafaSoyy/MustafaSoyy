@@ -1,6 +1,6 @@
 <h1 align="center">Mustafa Soy</h1>
 <p align="center"><img src="https://skillicons.dev/icons?i=python,sqlite,dart,flutter,js,git&amp;perline=6" width="220" alt="Python, SQLite, Dart, Flutter, JavaScript and Git"></p>
-<p align="center"><strong>Computer Engineering · KTO Karatay University</strong><br>I build mobile apps and test software, from bug reports to concurrent booking requests.<br><strong>Summer 2027</strong> · Seeking a software development or QA internship in Kayseri or Konya.</p>
+<p align="center"><strong>Computer Engineering · KTO Karatay University</strong><br>Focused on mobile development, software quality, and practical systems engineering.<br><strong>Summer 2027</strong> · Seeking a software development or QA internship in Kayseri or Konya.</p>
 <p align="center"><a href="https://mustafasoyy.github.io/Mustafa_Soy_CV.pdf"><strong>View CV</strong></a> &nbsp; · &nbsp; <a href="https://mustafasoyy.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mustafasoy/">LinkedIn</a></p>
 
 > 🥉 **TEKNOFEST 2026 · 3rd in Türkiye** · [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html)  
@@ -10,14 +10,14 @@
 
 Award-winning team work with Anadolu Karataylıları. My role focused on bug detection, project coordination and team communication. The repositories preserve upstream authorship and commit history; subsequent maintenance changes are tracked separately.
 
-| Project | Purpose |
-| --- | --- |
-| [PerformancePars](https://github.com/MustafaSoyy/performancepars) | Linux system performance monitoring |
-| [Pardus Cihazımı Bul](https://github.com/MustafaSoyy/parduscihazimibul) | Opt-in device location prototype |
-| [Pardus Yansıt](https://github.com/MustafaSoyy/pardusyansit) | Wireless display integration |
-| [SearchPars](https://github.com/MustafaSoyy/searchpars) | AI-assisted search |
-| [CommunicatePars](https://github.com/MustafaSoyy/communicatepars) | Cross-device integration |
-| [AsistanPars](https://github.com/MustafaSoyy/asistanpars) | Desktop personal assistant |
+| Project | Purpose | Automated checks |
+| --- | --- | --- |
+| [PerformancePars](https://github.com/MustafaSoyy/performancepars) | Linux system performance monitoring | [![Quality checks](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml) |
+| [Pardus Cihazımı Bul](https://github.com/MustafaSoyy/parduscihazimibul) | Opt-in device location prototype | [![Quality checks](https://github.com/MustafaSoyy/parduscihazimibul/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/parduscihazimibul/actions/workflows/quality.yml) |
+| [Pardus Yansıt](https://github.com/MustafaSoyy/pardusyansit) | Wireless display integration | [![Quality checks](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml) |
+| [SearchPars](https://github.com/MustafaSoyy/searchpars) | AI-assisted search | [![Quality checks](https://github.com/MustafaSoyy/searchpars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/searchpars/actions/workflows/quality.yml) |
+| [CommunicatePars](https://github.com/MustafaSoyy/communicatepars) | Cross-device integration | [![Quality checks](https://github.com/MustafaSoyy/communicatepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/communicatepars/actions/workflows/quality.yml) |
+| [AsistanPars](https://github.com/MustafaSoyy/asistanpars) | Desktop personal assistant | [![Quality checks](https://github.com/MustafaSoyy/asistanpars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/asistanpars/actions/workflows/quality.yml) |
 
 Original repositories: [techasl7585](https://github.com/techasl7585).
 
@@ -42,6 +42,10 @@ Eight clients try to book the same lab. The API uses a SQLite transaction to acc
 **[Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi)** · Flutter / Dart &nbsp; [![Android build and Dart checks](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/vakit-rehberi/actions/workflows/test.yml)
 
 A classmate and I built a prayer schedule with reminders and Qibla direction. The [Android 14 emulator test](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) verifies startup and navigation. Compass and reminder checks on physical devices are pending.
+
+**[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** · JavaScript / offline PWA · [![Pocket Ledger checks](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml)
+
+Turkish-language personal budgeting with exact integer-kuruş arithmetic, local storage, validated backups and CSV export. 32 local automated tests passed; physical-device installation has not been verified. See the repository for publication status.
 
 ## Planning & QA tools
 
