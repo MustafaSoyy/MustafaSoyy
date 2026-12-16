@@ -21,6 +21,12 @@ The following changes were implemented with AI assistance at Mustafa's request. 
 | SlotLedger | Reject ambiguous duplicate JSON keys before reserving a slot | [Issue](https://github.com/MustafaSoyy/slotledger/issues/1), [PR](https://github.com/MustafaSoyy/slotledger/pull/2), [Studio follow-up PR](https://github.com/MustafaSoyy/slotledger/pull/4), [passing CI](https://github.com/MustafaSoyy/slotledger/actions/runs/49833490213) |
 | Pocket Ledger | Restore source package, run automated tests and deploy | [Workflow](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49832000607) |
 
+## Additional verified quality results
+
+- PerformancePars: [verified Debian build, package metadata and checksum artifact](https://github.com/MustafaSoyy/performancepars/actions/runs/49835522612).
+- SlotLedger: [11 tests, 84% combined statement/branch coverage, Chrome integration and coverage artifacts](https://github.com/MustafaSoyy/slotledger/actions/runs/49835679039).
+- Pocket Ledger: [32 tests, actual Chrome mobile-viewport smoke test, offline reload and Pages deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49837036304).
+
 ## Verification limits
 
 Automated analysis, unit tests and builds do not establish physical-device compatibility. Real Pardus hardware and Android/iOS installation checks remain to be recorded by a person. No artificial contribution history, invented reviews or unverified personal claims are included.
