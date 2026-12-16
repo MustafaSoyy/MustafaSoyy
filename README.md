@@ -12,14 +12,15 @@
 
 | Focus | Project | Technical evidence |
 | --- | --- | --- |
-| Backend & concurrency | **[SlotLedger](https://github.com/MustafaSoyy/slotledger)** | [Transaction design](https://github.com/MustafaSoyy/slotledger/blob/main/docs/ARCHITECTURE.md) · [Current test runs](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml) |
-| Mobile development | **[Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi)** | [Android emulator verification](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) |
+| Backend & concurrency | **[SlotLedger](https://github.com/MustafaSoyy/slotledger)** | [Opening finder & transaction flow](https://github.com/MustafaSoyy/slotledger#try-the-opening-finder) · [Current test runs](https://github.com/MustafaSoyy/slotledger/actions/workflows/test.yml) |
+| Mobile development | **[Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi)** | [Debug APK & Dart tests](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49919833792) · [Earlier emulator run](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) |
 | Algorithms | **[TourBench](https://mustafasoyy.github.io/tourbench/)** | [Source and tests](https://github.com/MustafaSoyy/tourbench) · 2-opt vs. exact Held–Karp |
 | Software quality | **[SearchPars](https://github.com/MustafaSoyy/searchpars)** · team fork | [Regression fix and passing PR](https://github.com/MustafaSoyy/searchpars/pull/1) |
-| Offline web applications | **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** | [Automated checks & deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49837036304) |
+| Offline web applications | **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** | [Try the six-month chart](https://mustafasoyy.github.io/pocket-ledger/#demo) · [Offline Chrome test](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49920559314) |
 
 ### Reproduce a result
 
+- **Scheduling** · [Open CoreQueue](https://mustafasoyy.github.io/corequeue/), choose a metric and apply the best Round Robin time slice from 20 simulations.
 - **Booking conflicts** · [Run the concurrent booking tests](https://github.com/MustafaSoyy/slotledger/blob/main/test_ledger.py) to see what happens when two requests compete for one room.
 - **Route quality** · [Inspect the exhaustive reference test](https://github.com/MustafaSoyy/tourbench/blob/main/engine.test.mjs) that checks the exact solver on small maps.
 - **Data integrity** · [Review Pocket Ledger’s restore tests](https://github.com/MustafaSoyy/pocket-ledger/blob/main/model.test.js) for invalid backups and transaction fields.
@@ -48,7 +49,7 @@ A classmate and I built a prayer schedule with reminders and Qibla direction. Th
 
 **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** · JavaScript / offline PWA · [![Pocket Ledger checks](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml)
 
-Turkish-language personal budgeting with exact integer-kuruş arithmetic, local storage, validated backups and CSV export. [Verified CI and deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49837036304). Real Chrome and offline reload checks passed. Physical-device installation has not been verified.
+Turkish-language personal budgeting with exact integer-kuruş arithmetic, local storage, validated backups and CSV export. [Verified CI and deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49920559314). Real Chrome and offline reload checks passed. Physical-device installation has not been verified.
 
 ## TEKNOFEST · Pardus team projects
 
