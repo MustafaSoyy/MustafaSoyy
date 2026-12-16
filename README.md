@@ -6,6 +6,8 @@
 > 🥉 **TEKNOFEST 2026 · 3rd in Türkiye** · [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html)  
 > I reported bugs, coordinated tasks and handled team communication for Anadolu Karataylıları in the Development category.
 
+[**Engineering contribution record →**](CONTRIBUTIONS.md) · Competition responsibilities, documented fixes, issue/PR history and reproducible test evidence.
+
 ## TEKNOFEST · Pardus team projects
 
 Award-winning team work with Anadolu Karataylıları. My role focused on bug detection, project coordination and team communication. The repositories preserve upstream authorship and commit history; subsequent maintenance changes are tracked separately.
@@ -45,7 +47,7 @@ A classmate and I built a prayer schedule with reminders and Qibla direction. Th
 
 **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** · JavaScript / offline PWA · [![Pocket Ledger checks](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml)
 
-Turkish-language personal budgeting with exact integer-kuruş arithmetic, local storage, validated backups and CSV export. 32 local automated tests passed; physical-device installation has not been verified. See the repository for publication status.
+Turkish-language personal budgeting with exact integer-kuruş arithmetic, local storage, validated backups and CSV export. [Verified CI and deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49832000607). Physical-device installation has not been verified.
 
 ## Planning & QA tools
 
