@@ -1,6 +1,6 @@
 <h1 align="center">Mustafa Soy</h1>
 <p align="center"><img src="https://skillicons.dev/icons?i=python,sqlite,dart,flutter,js,git&amp;perline=6" width="220" alt="Python, SQLite, Dart, Flutter, JavaScript and Git"></p>
-<p align="center"><strong>Computer Engineering · KTO Karatay University</strong><br>Focused on mobile development, software quality, and practical systems engineering.<br><strong>Summer 2027</strong> · Seeking a software development or QA internship in Kayseri or Konya.</p>
+<p align="center"><strong>Computer Engineering · Year 2 · KTO Karatay University</strong><br>Focused on mobile development, software quality, and practical systems engineering.<br><strong>Summer 2027</strong> · Seeking a software development or QA internship in Kayseri or Konya.</p>
 <p align="center"><a href="https://mustafasoyy.github.io/Mustafa_Soy_CV.pdf"><strong>View CV</strong></a> &nbsp; · &nbsp; <a href="https://mustafasoyy.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mustafasoy/">LinkedIn</a></p>
 
 > 🥉 **TEKNOFEST 2026 · 3rd in Türkiye** · [Pardus Bug Detection and Suggestion Competition](https://tto.karatay.edu.tr/new/teknofest-sahnesinde-kto-karatay-gururu.html)  
@@ -8,20 +8,15 @@
 
 [**Engineering contribution record →**](CONTRIBUTIONS.md) · Competition responsibilities, documented fixes, issue/PR history and reproducible test evidence.
 
-## TEKNOFEST · Pardus team projects
+## Start here · Selected engineering work
 
-Award-winning team work with Anadolu Karataylıları. My role focused on bug detection, project coordination and team communication. The repositories preserve upstream authorship and commit history; subsequent maintenance changes are tracked separately.
-
-| Project | Purpose | Automated checks |
+| Focus | Project | Technical evidence |
 | --- | --- | --- |
-| [PerformancePars](https://github.com/MustafaSoyy/performancepars) | Linux system performance monitoring | [![Quality checks](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml) |
-| [Pardus Cihazımı Bul](https://github.com/MustafaSoyy/parduscihazimibul) | Opt-in device location prototype | [![Quality checks](https://github.com/MustafaSoyy/parduscihazimibul/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/parduscihazimibul/actions/workflows/quality.yml) |
-| [Pardus Yansıt](https://github.com/MustafaSoyy/pardusyansit) | Wireless display integration | [![Quality checks](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml) |
-| [SearchPars](https://github.com/MustafaSoyy/searchpars) | AI-assisted search | [![Quality checks](https://github.com/MustafaSoyy/searchpars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/searchpars/actions/workflows/quality.yml) |
-| [CommunicatePars](https://github.com/MustafaSoyy/communicatepars) | Cross-device integration | [![Quality checks](https://github.com/MustafaSoyy/communicatepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/communicatepars/actions/workflows/quality.yml) |
-| [AsistanPars](https://github.com/MustafaSoyy/asistanpars) | Desktop personal assistant | [![Quality checks](https://github.com/MustafaSoyy/asistanpars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/asistanpars/actions/workflows/quality.yml) |
-
-Original repositories: [techasl7585](https://github.com/techasl7585).
+| Backend & concurrency | **[SlotLedger](https://github.com/MustafaSoyy/slotledger)** | [Transaction design](https://github.com/MustafaSoyy/slotledger/blob/main/docs/ARCHITECTURE.md) · [HTTP tests](https://github.com/MustafaSoyy/slotledger/actions) |
+| Mobile development | **[Vakit Rehberi](https://github.com/MustafaSoyy/vakit-rehberi)** | [Android emulator verification](https://github.com/MustafaSoyy/vakit-rehberi/actions/runs/49569627084) |
+| Algorithms | **[TourBench](https://mustafasoyy.github.io/tourbench/)** | [Source and tests](https://github.com/MustafaSoyy/tourbench) · 2-opt vs. exact Held–Karp |
+| Software quality | **[SearchPars](https://github.com/MustafaSoyy/searchpars)** · team fork | [Regression fix and passing PR](https://github.com/MustafaSoyy/searchpars/pull/1) |
+| Offline web applications | **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** | [Automated checks & deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49832000607) |
 
 ## Interactive labs
 
@@ -48,6 +43,21 @@ A classmate and I built a prayer schedule with reminders and Qibla direction. Th
 **[Pocket Ledger](https://github.com/MustafaSoyy/pocket-ledger)** · JavaScript / offline PWA · [![Pocket Ledger checks](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pocket-ledger/actions/workflows/publish.yml)
 
 Turkish-language personal budgeting with exact integer-kuruş arithmetic, local storage, validated backups and CSV export. [Verified CI and deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49832000607). Physical-device installation has not been verified.
+
+## TEKNOFEST · Pardus team projects
+
+Award-winning team work with Anadolu Karataylıları. My role focused on bug detection, project coordination and team communication. The repositories preserve upstream authorship and commit history; subsequent maintenance changes are tracked separately.
+
+| Project | Purpose | Automated checks |
+| --- | --- | --- |
+| [PerformancePars](https://github.com/MustafaSoyy/performancepars) | Linux system performance monitoring | [![Quality checks](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/performancepars/actions/workflows/quality.yml) |
+| [Pardus Cihazımı Bul](https://github.com/MustafaSoyy/parduscihazimibul) | Opt-in device location prototype | [![Quality checks](https://github.com/MustafaSoyy/parduscihazimibul/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/parduscihazimibul/actions/workflows/quality.yml) |
+| [Pardus Yansıt](https://github.com/MustafaSoyy/pardusyansit) | Wireless display integration | [![Quality checks](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml) |
+| [SearchPars](https://github.com/MustafaSoyy/searchpars) | AI-assisted search | [![Quality checks](https://github.com/MustafaSoyy/searchpars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/searchpars/actions/workflows/quality.yml) |
+| [CommunicatePars](https://github.com/MustafaSoyy/communicatepars) | Cross-device integration | [![Quality checks](https://github.com/MustafaSoyy/communicatepars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/communicatepars/actions/workflows/quality.yml) |
+| [AsistanPars](https://github.com/MustafaSoyy/asistanpars) | Desktop personal assistant | [![Quality checks](https://github.com/MustafaSoyy/asistanpars/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/MustafaSoyy/asistanpars/actions/workflows/quality.yml) |
+
+Original repositories: [techasl7585](https://github.com/techasl7585).
 
 ## Planning & QA tools
 
