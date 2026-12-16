@@ -18,7 +18,7 @@ The following changes were implemented with AI assistance at Mustafa's request. 
 | AsistanPars | Handle unavailable storage and synchronous asynchronous-operation failures | [Fix](https://github.com/MustafaSoyy/asistanpars/commit/178fc90702508dfe9f2b29491c0f05aac8093277), [CI](https://github.com/MustafaSoyy/asistanpars/actions/runs/49830103114) |
 | CommunicatePars | Restrict device-control routes to loopback; document remaining LAN risk | [Fix](https://github.com/MustafaSoyy/communicatepars/commit/d5c578d0200e4e5286db83770d790ca9c40a9193), [CI](https://github.com/MustafaSoyy/communicatepars/actions/runs/49830217223) |
 | PerformancePars | Add Linux quality checks and treat informational framework deprecations as non-fatal | [Workflow fix](https://github.com/MustafaSoyy/performancepars/commit/fc5c13cb6678ecb29aa51110fc95dd480e1e3a4a), [CI](https://github.com/MustafaSoyy/performancepars/actions/runs/49831771819) |
-| SlotLedger | Reject ambiguous duplicate JSON keys before reserving a slot | [Issue](https://github.com/MustafaSoyy/slotledger/issues/1), [PR](https://github.com/MustafaSoyy/slotledger/pull/2) |
+| SlotLedger | Reject ambiguous duplicate JSON keys before reserving a slot | [Issue](https://github.com/MustafaSoyy/slotledger/issues/1), [PR](https://github.com/MustafaSoyy/slotledger/pull/2), [Studio follow-up PR](https://github.com/MustafaSoyy/slotledger/pull/4), [passing CI](https://github.com/MustafaSoyy/slotledger/actions/runs/49833490213) |
 | Pocket Ledger | Restore source package, run automated tests and deploy | [Workflow](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49832000607) |
 
 ## Verification limits
