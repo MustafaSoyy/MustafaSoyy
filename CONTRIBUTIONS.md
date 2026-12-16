@@ -27,6 +27,22 @@ The following changes were implemented with AI assistance at Mustafa's request. 
 - SlotLedger: [11 tests, 84% combined statement/branch coverage, Chrome integration and coverage artifacts](https://github.com/MustafaSoyy/slotledger/actions/runs/49835679039).
 - Pocket Ledger: [32 tests, actual Chrome mobile-viewport smoke test, offline reload and Pages deployment](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49837036304).
 
+## Development timeline and provenance
+
+| Period | Milestone | Repository evidence |
+| --- | --- | --- |
+| July 2026 | Original Pardus team repository development (upstream history, not personal commit credit) | [CommunicatePars history](https://github.com/MustafaSoyy/communicatepars/commits/main/) |
+| 13 December 2026 | Git/GitHub coursework repository | [Initial commit](https://github.com/MustafaSoyy/simple-interest-calculator/commit/d18e22a9de1e13eaee34bee506ef74ffb00404a1) |
+| 14–15 December 2026 | Vakit Rehberi publication and validation; portfolio and software utilities | [Mobile commit history](https://github.com/MustafaSoyy/vakit-rehberi/commits/main/) |
+| 15 December 2026 | SlotLedger and TourBench repository creation | [SlotLedger initial commit](https://github.com/MustafaSoyy/slotledger/commit/bdf5630492cb1d9e5c12d861371c987ba3d68db0), [TourBench initial commit](https://github.com/MustafaSoyy/tourbench/commit/7cd3a9c1f2182f17c123617cea47e7d6dd7a6a26) |
+| 16 December 2026 | AI-assisted maintenance, regression fixes, CI, coverage and browser verification | [SlotLedger PR history](https://github.com/MustafaSoyy/slotledger/pulls?q=is%3Apr+is%3Aclosed), [Pocket Ledger checks](https://github.com/MustafaSoyy/pocket-ledger/actions/runs/49837036304) |
+
+Commit authorship metadata alone does not establish independent implementation. The timeline dates are actual repository records, not the start date of any offline work or an estimate of individual coding effort.
+
+### Next owner-run verification
+
+[Physical Android acceptance issue](https://github.com/MustafaSoyy/vakit-rehberi/issues/1): record real device observations, reproduce defects, and submit a reviewed fix if needed. Keep personal implementation, AI-assisted work and team work distinguishable.
+
 ## Verification limits
 
 Automated analysis, unit tests and builds do not establish physical-device compatibility. Real Pardus hardware and Android/iOS installation checks remain to be recorded by a person. No artificial contribution history, invented reviews or unverified personal claims are included.
