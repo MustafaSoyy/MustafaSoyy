@@ -76,3 +76,5 @@ Turkish-language personal budgeting with exact integer-kuruş arithmetic, local 
 - [Introduction to Web Development with HTML, CSS, JavaScript](https://www.coursera.org/account/accomplishments/records/TUQBOP5AIQ6I)
 
 </details>
+
+**[Manual verification plan](MANUAL-TEST-PLAN.md)** · Physical-device acceptance checks, with results recorded only after testing.
